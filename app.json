@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Greek Freestyle Rap Training",
+    "slug": "greek-freestyle-rap-training",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Allow microphone access to record your freestyle takes."
+      }
+    },
+    "android": {
+      "permissions": ["RECORD_AUDIO"]
+    }
+  }
+}
