@@ -1,0 +1,53 @@
+[
+  {
+    "id": "athens-night",
+    "title": "Athens Night Cypher",
+    "bpm": 92,
+    "vibe": "Boom bap / dark alley",
+    "audioUri": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "rhyme_chain": [
+      "δρόμος",
+      "νόμος",
+      "τρόμος",
+      "ώμος",
+      "κόσμος",
+      "πόνος",
+      "χρόνος",
+      "φόνος"
+    ]
+  },
+  {
+    "id": "thessaloniki-smoke",
+    "title": "Thessaloniki Smoke",
+    "bpm": 84,
+    "vibe": "Laid-back head nod",
+    "audioUri": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "rhyme_chain": [
+      "φωτιά",
+      "ματιά",
+      "καρδιά",
+      "βραδιά",
+      "γωνιά",
+      "σκιά",
+      "μαγκιά",
+      "στεριά"
+    ]
+  },
+  {
+    "id": "piraeus-grit",
+    "title": "Piraeus Grit",
+    "bpm": 104,
+    "vibe": "Fast cypher pressure",
+    "audioUri": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "rhyme_chain": [
+      "λιμάνι",
+      "στεφάνι",
+      "φτάνει",
+      "χάνει",
+      "κάνει",
+      "πιάνει",
+      "βγάνει",
+      "σπάει"
+    ]
+  }
+]

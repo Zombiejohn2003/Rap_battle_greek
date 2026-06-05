@@ -1,0 +1,35 @@
+{
+  "name": "greek-freestyle-rap-training",
+  "version": "1.0.0",
+  "description": "A Greek freestyle rap trainer built with React Native and Expo.",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zombiejohn2003/Rap_battle_greek.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Zombiejohn2003/Rap_battle_greek/issues"
+  },
+  "homepage": "https://github.com/Zombiejohn2003/Rap_battle_greek#readme",
+  "dependencies": {
+    "expo": "^56.0.8",
+    "expo-av": "^16.0.8",
+    "react": "^19.2.7",
+    "react-native": "^0.85.3",
+    "react-native-reanimated": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.16",
+    "typescript": "^6.0.3"
+  }
+}
